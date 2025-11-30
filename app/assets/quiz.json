@@ -1,0 +1,12 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "Lights are flickering. What do you do?",
+      "answers": [
+        {"text": "Lift my hand like a badass", "score": {"eleven": 3}},
+        {"text": "Call Dustin", "score": {"dustin": 3}}
+      ]
+    }
+  ]
+}
